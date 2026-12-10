@@ -15,11 +15,11 @@ I don't trust a quiet SIEM. I check that the telemetry is actually arriving, tri
 
 #### 📌 Start with these write-ups
 
-- **My IDS was running and detecting nothing.** Only 386 Suricata rules were loaded, and HOME_NET treated the attack segment as internal. *(Build log, Phase 2 Entry 009)*
-- **A config command that reported success and did nothing.** I traced a broken Wazuh → Splunk pipeline hop by hop to a forwarder input that was never written to disk. *(Entry 008)*
-- **Closing a level-12 alert as a false positive.** Wazuh rule 92058, application shimming (T1546.011): alert → context → evidence → verdict. *(Entry 011)*
-- **IR-2026-002: an outage traced to one coax cable.** Household speeds collapsed after a MoCA reset. Single-variable isolation found the adapters had dropped into the cable modem's frequency band. Full timeline, root cause and fix. *(Physical lab)*
-- **A used switch that remembered its last owner.** A factory reset cleared the passwords but not the login history, and the factory-default SNMP community still had read-write access. *(Physical lab, switch setup)*
+- **My IDS was running and detecting nothing.** Only 386 Suricata rules were loaded, and HOME_NET treated the attack segment as internal. *([Build log](https://github.com/Darryl3390/soc-homelab/blob/main/build-log.md), Phase 2 Entry 009)*
+- **A config command that reported success and did nothing.** I traced a broken Wazuh → Splunk pipeline hop by hop to a forwarder input that was never written to disk. *([Build log](https://github.com/Darryl3390/soc-homelab/blob/main/build-log.md), Entry 008)*
+- **Closing a level-12 alert as a false positive.** Wazuh rule 92058, application shimming (T1546.011): alert → context → evidence → verdict. *([INV-001](https://github.com/Darryl3390/soc-homelab/blob/main/investigations/INV-001-wazuh-92058-appshim.md))*
+- **IR-2026-002: an outage traced to one coax cable.** Household speeds collapsed after a MoCA reset. Single-variable isolation found the adapters interfering with the cable modem. Full timeline, root cause and fix. *([Incident report](https://github.com/Darryl3390/home-lab-physical-build/blob/main/docs/incidents/IR-2026-002-moca-modem-interference.md))*
+- **A used switch that remembered its last owner.** A factory reset cleared the passwords but not the login history, and the factory-default SNMP community still had read-write access. *([Switch setup](https://github.com/Darryl3390/home-lab-physical-build/blob/main/docs/switch-setup.md))*
 
 #### 🛠️ Currently
 
