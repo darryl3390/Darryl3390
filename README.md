@@ -28,4 +28,4 @@ I don't trust a quiet SIEM. I check that the telemetry is actually arriving, tri
 
 ---
 
-[LinkedIn](https://www.linkedin.com/in/darryl-briggs-mba-pmp-5893b5139) · darryl.briggs3390@gmail.com · NY metro · Open to SOC Analyst roles (remote/hybrid)
+[LinkedIn](https://www.linkedin.com/in/darryl-briggs-cyber) · darryl.briggs3390@gmail.com · NY metro · Open to SOC Analyst roles (remote/hybrid)
